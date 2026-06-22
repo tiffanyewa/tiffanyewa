@@ -15,5 +15,5 @@ Python | MATLAB | Jupyter | NumPy | Pandas | Matplotlib | Machine Learning
 ## Courses
 - EPS88 – Python for Earth Science (UC Berkeley)
 - EPS130 – Seismology and Geophysics (UC Berkeley)
-- GEOV112 – Applied Geophysics (University of Bergen)
-- GEOV265 – Applied Geophysics II (University of Bergen)
+- GEOV112 – Physics of the Solid Earth (University of Bergen)
+- GEOV265 – Applied Geophysics (University of Bergen)
