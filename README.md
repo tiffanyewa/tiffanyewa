@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tiffany
 
-<!--
-**tiffanyewa/tiffanyewa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Geoscience student at the University of Bergen, specializing in geophysics,
+seismology, and reservoir physics.
 
-Here are some ideas to get you started:
+## What I Work On
+- PINNs — Physics-Informed Neural Networks for seismic tomography and wavefield modelling
+- Seismology — earthquake location, focal mechanisms, travel-time analysis
+- Earth Data Science — Python for geoscience data analysis
+- Applied Geophysics — MATLAB modelling and exercises
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python | MATLAB | Jupyter | NumPy | Pandas | Matplotlib | Machine Learning
+
+## Courses
+- EPS88 – Python for Earth Science (UC Berkeley)
+- EPS130 – Seismology and Geophysics (UC Berkeley)
+- GEOV112 – Applied Geophysics (University of Bergen)
+- GEOV265 – Applied Geophysics II (University of Bergen)
